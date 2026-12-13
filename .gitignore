@@ -1,0 +1,67 @@
+# NativeBox — .gitignore (Android Studio, Gradle, Kotlin, NDK & Security)
+
+# Local SDK paths, environment files & signing credentials (NEVER commit)
+local.properties
+keystore.properties
+signing.properties
+secrets.properties
+google-services.json
+.env
+.env.*
+*.env
+
+# Signing keystores, private keys & certificates (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.mobileprovision
+
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+*/build/
+.cxx/
+app/.cxx/
+dist/
+captures/
+output/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.hprof
+
+# Android Studio / IntelliJ IDEA / Kotlin caches
+.idea/
+.kotlin/
+.navigation/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Native C/C++ intermediates & local runtime artifacts
+*.o
+*.a
+*.d
+*.tar.zst
+*.tar.gz
+*.tar.xz
+*.img
+
+# Logs, temporary files & OS metadata
+*.log
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
