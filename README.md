@@ -90,6 +90,15 @@ NativeBox is under active development toward **V1.0.0 Early Access**:
 
 ---
 
+## 🌐 Official Channels
+
+- **Official Website:** https://nativebox.site
+- **NativeBox GitHub:** https://github.com/RimvydopOfficial/NativeBox
+- **NativeBox YouTube:** https://www.youtube.com/@NativeBox-yt
+- **Creator Channel (Rimvydop+):** https://www.youtube.com/@rimvydoplus
+
+---
+
 ## 🐛 Issue Reporting & Contact
 
 - **Website:** https://nativebox.site
@@ -99,8 +108,6 @@ When reporting a bug, please include:
 1. Device model, SoC/GPU, RAM, and Android version.
 2. NativeBox version and whether hardware GPU acceleration or isolated compatibility layers were enabled.
 3. Clear steps to reproduce the issue and any relevant error messages (remove personal paths or sensitive information before posting logs).
-
-Additional official social media and video channels will be linked here once published.
 
 ---
 
